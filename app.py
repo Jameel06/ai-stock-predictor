@@ -26,7 +26,7 @@ def predict_stock(stock_name):
     return prediction[-1], data
 
 # UI
-st.title("📈 AI Stock Price Predictor")
+st.title("💰 AI Finance Dashboard - Stock Predictor")
 
 stock = st.text_input("Enter Stock Symbol (e.g., RELIANCE.NS)")
 
